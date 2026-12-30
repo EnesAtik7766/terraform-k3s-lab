@@ -6,3 +6,10 @@
     terraform init
     terraform apply
     terraform destroy
+
+## Ekran görüntüleri
+### Sanal makineler
+![3 VM](images/vm.png)
+
+### Ağ, subnet ve firewall
+![Ağ ve firewall](images/ag.png)
